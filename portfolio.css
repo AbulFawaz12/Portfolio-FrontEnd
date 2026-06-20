@@ -1,0 +1,160 @@
+body{
+    font-family: "Black Ops One", system-ui;
+    margin:0;
+    background-color: rgb(222, 220, 220);
+    padding-bottom: 1000px;
+}
+
+.left{
+    display: flex;
+    justify-content: center;
+    width:200px;
+}
+.fawaz{
+    margin-left:88px;
+    font-size: 25px;
+     color:gray;
+     cursor: pointer;
+}
+.fa{
+    color:purple;
+}
+
+.contact{
+    color:white;
+    background-color: purple;font-size: 20px;
+    padding: 8px 12px 8px 12px;
+    border: none;
+    border-radius: 10px ;
+    cursor: pointer;
+}
+.header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+      position:fixed;
+    top:0;
+    left:0;
+    right:0;
+    height:100px;
+    z-index:100;
+    background-color: rgb(222, 220, 220);
+    border-bottom:1px solid rgb(188, 187, 187);
+   
+}
+
+.middle{
+    flex-direction: row;
+    display: flex;
+    justify-content: center;
+}
+.middle-elements{
+    width: 120px;
+    height: 100px;
+    flex-direction: row;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.middle-elements:hover{
+    background-color: purple;
+}
+
+.middle p{
+    margin:0;
+font-size:20px ;
+justify-items: center;
+align-items: center;
+}
+.right{
+    display:flex;
+    justify-content: center;
+    width: 200px;
+}
+.bodyy{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    margin-top:100px;
+
+}
+.bodyy p{
+    margin:0;
+}
+.myname{
+    font-size: 60px;
+    color:gray;
+}
+.role{
+    margin-top: 20px !important;
+    margin-bottom: 30px !important;
+    font-size: 40px;
+    color:gray;
+}
+.left-side{
+    margin-left: 100px;
+    width: 700px;
+}
+.buttons{
+    display: flex;
+    gap:50px;
+    flex-direction: row;
+}
+.introduction{
+    margin-bottom: 30px !important;
+}
+.me{
+    height: 50px;
+    width:150px;
+    color:white;
+    background-color: purple;
+    font-size: 20px;
+    padding: 12px 16px 12px 16px;
+    border-radius: 10px ;
+    cursor: pointer;
+    border:none;
+    transition: background-color, color 0.3s;
+}
+.me:hover{
+    color:purple;
+    background-color: white;
+    
+}
+.proj{
+    width:150px;
+    color:purple;
+    background-color: white;
+    font-size: 20px;
+    padding: 12px 16px 12px 16px;
+    border-width: 2px;
+    border-style:solid;
+    border-color: purple;
+    border-radius: 10px ;
+    cursor: pointer;
+    transition: background-color, color 0.3s;
+}
+.proj:hover{
+    color:white;
+    background-color: purple;
+}
+
+.portfolio-photo{
+    display: flex;
+    justify-content:right;
+    height: 630px;
+    width:100%;
+
+}
+.logos{
+    margin-top: 40px !important;
+    display:flex;
+    flex-direction: row;
+    gap:20px;
+    cursor: pointer;
+}
+.logos img{
+    height:40px;
+    border-radius:20px;
+}
